@@ -3,3 +3,4 @@ spring:
     name: task-api
 server:
   port: 8080
+  shutdown: graceful
